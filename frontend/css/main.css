@@ -1,0 +1,125 @@
+/* Global Styles */
+
+.small-tile{
+    font-size: 16px;
+}
+.medium-tile{
+    font-size: 26px;
+}
+.large-tile{
+    font-size: 62px;
+}
+/* =========================
+   SPACE GROTESK
+========================= */
+.grotesk-300 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 300;
+}
+
+.grotesk-400 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 400;
+}
+
+.grotesk-500 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+}
+
+.grotesk-600 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+}
+
+.grotesk-700 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+}
+
+
+/* =========================
+   MONTSERRAT
+========================= */
+.montserrat-400 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+}
+
+.montserrat-600 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+.montserrat-700 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+
+/* =========================
+   LATO
+========================= */
+.lato-300 {
+  font-family: 'Lato', sans-serif;
+  font-weight: 300;
+}
+
+.lato-400 {
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+}
+
+.lato-700 {
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+}
+/* Global Styles */
+
+
+
+.mobile-menu{
+    display: none;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header .logo-section{}
+.header .logo-section a{}
+.header .logo-section a img{
+    max-width: 240px;
+}
+.header .navbar{}
+.header .navbar .navbar-items{}
+.header .navbar .navbar-items a{
+    position: relative;
+}
+.header .navbar .navbar-items a::before{
+    position: absolute;
+    content: ' ';
+    width:0;
+    height: 2px;
+    background-color: #000;
+    left: 4%;
+    bottom: -4px;
+    transition: .2s linear;
+}
+.header .navbar .navbar-items a:hover::before{
+    width: 92%;
+}
+.header .navbar .navbar-items a:hover{
+    color: #000;
+}
+
+.hero{
+    min-height: calc(100vh - 180px);
+}
+
+/* Vision images use full width inside grid columns */
+.vision-images .grid > a > img{
+  display: block;
+  width: 100%;
+  margin: 0;
+}

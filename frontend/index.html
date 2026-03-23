@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@400;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <div class="background-controller">
+        <div class="position-controller px-24 py-6">
+            <div class="mobile-menu">
+                <!-- We create mobile menu here -->
+            </div>
+            <section class="header mx-auto w-full">
+                <div class="logo-section">
+                    <a href="#">
+                        <img src="https://farktorcdn.com/Library/Upl/5500186/All/Fr-5500186282024135957_paulmark-logo-2.svg" alt="Logo">
+                    </a>
+                </div>
+                <div class="navbar">
+                    <div class="navbar-items flex items-center gap-6">
+                        <a class="montserrat-600" href="#">Ana Sayfa</a>
+                        <a class="montserrat-600" href="#">Hakkımızda</a>
+                        <a class="montserrat-600" href="#">Hizmetler</a>
+                        <a class="montserrat-600" href="#">İletişim</a>
+                    </div>
+                    <!-- We add language section later -->
+                    <!-- <div class="lang-section">
+                        <a href="#">EN</a>
+                        <a href="#">TR</a>
+                    </div> -->
+                </div>
+            </section>
+            <section class="hero mt-12 sm:mt-16 md:mt-24 lg:mt-32 mx-auto w-full">
+                <div class="hero-items flex items-center justify-between">
+                    <div class="video-section">
+                        <div class="hero-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/Phw1xdmyMoU?si=kGCsppvmStIDi-qX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <div class="text-area">
+                        <h1 class="grotesk-700 medium-tile">Creative Digital Agency</h1>
+                        <h2 class="montserrat-600 large-tile leading-none mt-2">Our Services</h2>
+                        <p class="lato-400 small-tile mt-1">
+                        We build modern and scalable digital experiences.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="vision mx-auto w-full">
+                <div class="vision-content">
+                    <div class="flex flex-col md:flex-row md:items-start md:gap-8">
+                        <div class="vision-text w-full md:w-1/2">
+                            <h2 class="grotesk-700 medium-tile">Our Vision</h2>
+                            <p class="lato-400 small-tile mt-1">
+                                We are a team of passionate individuals who are dedicated to creating innovative and impactful digital solutions. Our vision is to be a leading digital agency that empowers businesses to thrive in the digital age. We strive to deliver exceptional results through creativity, collaboration, and cutting-edge technology.
+                            </p>
+                        </div>
+                        <div class="vision-images w-full md:w-1/2">
+                            <div class="grid grid-cols-1 md:grid-cols-[60%_40%] gap-4 mb-4" style="width:calc(100% - 1rem)">
+                                <a href="#" class="block overflow-hidden rounded">
+                                    <img src="https://picsum.photos/id/1018/1200/800" alt="Vision 1" class="w-full h-48 md:h-64 lg:h-80 object-cover transform transition-transform duration-300 md:hover:scale-[1.2]">
+                                </a>
+                                <a href="#" class="block overflow-hidden rounded">
+                                    <img src="https://picsum.photos/id/1025/1200/800" alt="Vision 2" class="w-full h-48 md:h-64 lg:h-80 object-cover transform transition-transform duration-300 md:hover:scale-[1.2]">
+                                </a>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-[40%_60%] gap-4" style="width:calc(100% - 1rem)">
+                                <a href="#" class="block overflow-hidden rounded">
+                                    <img src="https://picsum.photos/id/1035/1200/800" alt="Vision 3" class="w-full h-48 md:h-64 lg:h-80 object-cover transform transition-transform duration-300 md:hover:scale-[1.2]">
+                                </a>
+                                <a href="#" class="block overflow-hidden rounded">
+                                    <img src="https://picsum.photos/id/1043/1200/800" alt="Vision 4" class="w-full h-48 md:h-64 lg:h-80 object-cover transform transition-transform duration-300 md:hover:scale-[1.2]">
+                                </a>
+                            </div>
+                        </div>         
+                    </div>
+                </div>
+            </section>
+            <section class="services mt-4 mx-auto w-full">
+                <!-- Desktop grid (md+) -->
+                <div class="desktop-grid hidden md:grid grid-cols-3 gap-4">
+                        <a href="#" class="row-span-2 block overflow-hidden">
+                            <img src="https://picsum.photos/id/1050/1200/1600" alt="Service 1" class="w-full object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2] h-full">
+                        </a>
+                        <a href="#" class="col-span-2 row-span-1 block overflow-hidden">
+                            <img src="https://picsum.photos/id/1060/1600/900" alt="Service 2" class="w-full object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2] h-full">
+                        </a>
+                        <a href="#" class="row-span-1 block overflow-hidden">
+                            <img src="https://picsum.photos/id/1070/1200/800" alt="Service 3" class="w-full object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2] h-full">
+                        </a>
+                        <a href="#" class="row-span-1 block overflow-hidden">
+                            <img src="https://picsum.photos/id/1080/1200/800" alt="Service 4" class="w-full object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2] h-full">
+                        </a>
+                        <a href="#" class="col-span-2 block overflow-hidden">
+                            <img src="https://picsum.photos/seed/service5/1600/900" alt="Service 5" class="w-full object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2] h-full">
+                        </a>
+                        <a href="#" class="block overflow-hidden">
+                            <img src="https://picsum.photos/seed/service6/1200/800" alt="Service 6" class="w-full object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2] h-full">
+                        </a>
+                </div>
+                <!-- Mobile slider (visible on small screens) -->
+                <div class="mobile-slider md:hidden mt-4 relative">
+                    <div class="slides">
+                        <div class="slide">
+                            <a href="#" class="block overflow-hidden">
+                                <img src="https://picsum.photos/id/1050/1200/800" alt="Service 1" class="w-full h-64 object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2]">
+                            </a>
+                        </div>
+                        <div class="slide hidden">
+                            <a href="#" class="block overflow-hidden">
+                                <img src="https://picsum.photos/id/1060/1200/800" alt="Service 2" class="w-full h-64 object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2]">
+                            </a>
+                        </div>
+                        <div class="slide hidden">
+                            <a href="#" class="block overflow-hidden">
+                                <img src="https://picsum.photos/id/1070/1200/800" alt="Service 3" class="w-full h-64 object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2]">
+                            </a>
+                        </div>
+                        <div class="slide hidden">
+                            <a href="#" class="block overflow-hidden">
+                                <img src="https://picsum.photos/id/1080/1200/800" alt="Service 4" class="w-full h-64 object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2]">
+                            </a>
+                        </div>
+                        <div class="slide hidden">
+                            <a href="#" class="block overflow-hidden">
+                                    <img src="https://picsum.photos/seed/service5/1200/800" alt="Service 5" class="w-full h-64 object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2]">
+                            </a>
+                        </div>
+                        <div class="slide hidden">
+                            <a href="#" class="block overflow-hidden">
+                                <img src="https://picsum.photos/seed/service6/1200/800" alt="Service 6" class="w-full h-64 object-cover rounded transform transition-transform duration-300 md:hover:scale-[1.2]">
+                            </a>
+                        </div>
+                    </div>
+
+                    <button class="prev absolute left-2 top-1/2 -translate-y-1/2 z-20 w-10 h-10 flex items-center justify-center text-white rounded-full bg-gradient-to-r from-black/50 to-transparent">
+                        ‹
+                    </button>
+                    <button class="next absolute right-2 top-1/2 -translate-y-1/2 z-20 w-10 h-10 flex items-center justify-center text-white rounded-full bg-gradient-to-l from-black/50 to-transparent">
+                        ›
+                    </button>
+
+                    <!-- Owl came here later -->
+                </div> 
+                <div class="flex justify-end mt-4">
+                    <a href="#contact" aria-label="İletişime Geçin" class="montserrat-600 contact-btn bg-transparent text-black border rounded-[4px] py-2 px-[27px] transition-colors duration-200 ease-linear hover:bg-black hover:text-white" style="border:1px solid rgba(102,102,102,0.8); letter-spacing:1.1px">
+                        İletişime Geçin
+                    </a>  
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
