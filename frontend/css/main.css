@@ -123,3 +123,25 @@
   width: 100%;
   margin: 0;
 }
+
+
+.hero .hero-items{
+  gap: 40px;
+}
+
+.hero .hero-items .video-section{
+  flex: 1;
+  max-width: 2000px;
+}
+.hero .hero-items .video-section .hero-video iframe{
+  width: 100%;
+  min-height: calc(100vh - 279px);
+}
+.hero .hero-items .text-area{
+  width: 532px;
+}
+
+.hero .text-area h2{
+  font-size: 82px;
+  line-height: 1.1;
+}
